@@ -64,7 +64,7 @@ class Base {
             this.logWarn("read interval not defined");
         }
         this.logDebug("read every  " + readInterval + " minutes");
-        this.CronCreate(readInterval, this.Do);
+        this.CronCreate(readInterval, () => this.Do());
         this.CronStatus();
     }
     async Stop() {
@@ -222,7 +222,16 @@ class Base {
             //details siehe https://www.npmjs.com/package/cron
             const job = cron_1.CronJob.from({
                 cronTime: cronString,
-                onTick: () => callback(),
+                onTick: async () => {
+                    this.logDebug("cron job #" + nextCron + " triggered");
+                    try {
+                        await callback();
+                    }
+                    catch (e) {
+                        const errorDetails = e instanceof Error ? e.stack || e.message : String(e);
+                        this.logError("exception in cron job #" + nextCron + " [" + errorDetails + "]");
+                    }
+                },
                 onComplete: () => this.logDebug("cron job stopped"),
                 start: true,
                 timeZone: timezone

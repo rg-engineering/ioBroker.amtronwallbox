@@ -85,7 +85,7 @@ export default class Base {
         }
         this.logDebug("read every  " + readInterval + " minutes");
 
-        this.CronCreate(readInterval, this.Do);
+        this.CronCreate(readInterval, () => this.Do());
 
         this.CronStatus();
     }
@@ -269,7 +269,7 @@ export default class Base {
     }
     */
 
-    CronCreate(Minute: number, callback: () => void): void {
+    CronCreate(Minute: number, callback: () => Promise<void>): void {
         try {
             const timezone = this.timezone || "Europe/Berlin";
 
@@ -293,7 +293,15 @@ export default class Base {
             //details siehe https://www.npmjs.com/package/cron
             const job = CronJob.from({
                 cronTime: cronString,
-                onTick: () => callback(),
+                onTick: async () => {
+                    this.logDebug("cron job #" + nextCron + " triggered");
+                    try {
+                        await callback();
+                    } catch (e) {
+                        const errorDetails = e instanceof Error ? e.stack || e.message : String(e);
+                        this.logError("exception in cron job #" + nextCron + " [" + errorDetails + "]");
+                    }
+                },
                 onComplete: () => this.logDebug("cron job stopped"),
                 start: true,
                 timeZone: timezone
