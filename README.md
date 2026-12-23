@@ -56,6 +56,9 @@ Note: Since the boxes have different interfaces, it may be that not all interfac
   Placeholder for the next version (at the beginning of the line):
   ### **WORK IN PROGRESS**
 -->
+### **WORK IN PROGRESS**
+* (René) update dependencies
+
 ### 1.0.2 (2026-09-12)
 * (René) update dependencies
 
