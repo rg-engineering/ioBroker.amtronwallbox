@@ -1,8 +1,21 @@
 {
   "common": {
     "name": "amtronwallbox",
-    "version": "1.0.3",
+    "version": "1.0.4",
     "news": {
+      "1.0.4": {
+        "en": "bind cron callback to the wallbox instance and log scheduled-task errors",
+        "de": "Cron-Callback an die Wallbox-Instanz binden und Taskfehler protokollieren",
+        "ru": "привяжите cron callback к экземпляру wallbox и зарегистрируйте ошибки запланированных задач",
+        "pt": "vincule o callback cron à instância wallbox e registre erros",
+        "nl": "cron-callback koppelen aan de wallbox-instantie en fouten bij geplande taken registreren",
+        "fr": "lie le rappel cron à l'instance Wallbox et enregistre les erreurs de tâches planifiées",
+        "it": "associa cron callback alla wallbox e registra gli errori",
+        "es": "vincular cron callback a la instancia de Wallbox y registrar errores de tareas programadas",
+        "pl": "Powiąż wywołanie zwrotne cron z instancją wallbox i rejestruj błędy zaplanowanych zadań",
+        "uk": "прив'язати зворотний виклик cron до екземпляра wallbox та реєструвати помилки запланованих завдань",
+        "zh-cn": "将 cron 回调绑定到 wallbox 实例并记录计划任务错误"
+      },
       "1.0.3": {
         "en": "update dependencies",
         "de": "Abhängigkeiten updaten",
@@ -80,19 +93,6 @@
         "pl": "bug fix sentry",
         "uk": "виправлення помилок",
         "zh-cn": "错误修正哨兵"
-      },
-      "0.3.4": {
-        "en": "update dependencies + changes based on adapter checker",
-        "de": "aktualisierung abhängigkeiten + änderungen basierend auf adapter-checker",
-        "ru": "зависимости обновления + изменения на основе проверки адаптера",
-        "pt": "atualizar dependências + alterações com base no verificador de adaptadores",
-        "nl": "update afhankelijkheden + wijzigingen op basis van adaptercontrole",
-        "fr": "mettre à jour les dépendances + les changements basés sur le vérificateur d'adaptateur",
-        "it": "aggiornamento dipendenze + modifiche in base all'adattatore checker",
-        "es": "dependencias de actualización + cambios basados en el control de adaptador",
-        "pl": "aktualizacja zależności + zmiany w oparciu o sprawdzacz adaptera",
-        "uk": "оновлення залежності + зміни на основі перевірки адаптера",
-        "zh-cn": "根据适配器检查器更新依赖性+变化"
       }
     },
     "titleLang": {
