@@ -56,7 +56,7 @@ Note: Since the boxes have different interfaces, it may be that not all interfac
   Placeholder for the next version (at the beginning of the line):
   ### **WORK IN PROGRESS**
 -->
-### **WORK IN PROGRESS**
+### 1.0.3 (2026-12-23)
 * (René) update dependencies
 
 ### 1.0.2 (2026-09-12)
@@ -72,9 +72,6 @@ Note: Since the boxes have different interfaces, it may be that not all interfac
 
 ### 0.3.6 (2026-03-15)
 * (René) update dependencies + changes based on adapter checker
-
-### 0.3.5 (2025-10-26)
-* (René) bug fix sentry
 
 [Older changelogs can be found there](CHANGELOG_OLD.md)
 

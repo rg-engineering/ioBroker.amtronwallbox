@@ -1,7 +1,10 @@
 # Older changes
+## 0.3.5 (2025-10-26)
+* (René) bug fix sentry
+
+
 ## 0.3.4 (2025-10-21)
 * (René) update dependencies + changes based on adapter checker
-
 
 ## 0.3.3 (2025-10-04)
 * (René) update dependencies + changes based on adapter checker
